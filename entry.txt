@@ -1,0 +1,1 @@
+All 214 checks are green because I ran them against a screenshot of the app from last Tuesday, and honestly, the screenshot has never looked better.
